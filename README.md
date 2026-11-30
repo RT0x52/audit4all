@@ -12,7 +12,7 @@
 
 <br><br>
 
-<h3>A calm, plain-English security check for your Windows PC.</h3>
+<h3>A simple plain-English security check for your Windows PC.</h3>
 
 <a href="https://github.com/Raven9001/audit4all/releases/latest"><b>&#11015;&#65039; Download</b></a>
 &nbsp;&nbsp;|&nbsp;&nbsp;
@@ -132,23 +132,26 @@ AUDIT4ALL works fully offline. Without a key, a built-in rule engine writes the 
 3. **Or** set it before launching:
 
 ```bat
-set GROQ_API_KEY=your_key_here
+## 🔒 Privacy
 
-</details>
-🔒 Privacy
-<table> <tr> <td align="center" width="25%"><h3>&#127968;</h3><b>Local</b><br><sub>Port, startup and packet checks run on your PC</sub></td> <td align="center" width="25%"><h3>&#128221;</h3><b>Text only</b><br><sub>With AI on, only a short description of findings is sent. Never packets or files</sub></td> <td align="center" width="25%"><h3>&#128683;</h3><b>No key, no upload</b><br><sub>Nothing leaves your computer</sub></td> <td align="center" width="25%"><h3>&#9989;</h3><b>Verified</b><br><sub>Autoruns is deleted if the Microsoft signature fails</sub></td> </tr> </table>
-🛠️ Run from source
-bash
+| 🏠 Local | 📝 Text only | 🚫 No key, no upload | ✅ Verified |
+| :---: | :---: | :---: | :---: |
+| Port, startup, and packet checks run on your PC | With AI on, only a short description of findings is sent—never packets or files | Nothing leaves your computer | Autoruns is deleted if the Microsoft signature fails |
 
-git clone https://github.com/Raven9001/audit4all.git
+## 🛠️ Run from source
+
+```bash
+git clone [https://github.com/Raven9001/audit4all.git](https://github.com/Raven9001/audit4all.git)
 cd audit4all
 pip install -r requirements.txt
 python audit4all.py              # desktop app
 python -m streamlit run app.py   # browser app
+```
 
-<details> <summary><b>Project layout</b></summary>
-text
+<details>
+<summary><b>Project layout</b></summary>
 
+```text
 audit4all.py        Desktop app (Tkinter)
 app.py              Browser app (Streamlit)
 backend.py          Port scanning, report building, summaries
@@ -158,16 +161,20 @@ pcap_analyzer.py    Live traffic capture and detection rules
 run_audit4all.bat   One-click launcher
 banner.svg          README image
 preview.svg         README image
+```
 
 </details>
-⚠️ Honest limits
 
-    [!WARNING]
-    AUDIT4ALL is a first look, not antivirus. A clean result means nothing obviously wrong was found, not that your PC is guaranteed safe. If something is flagged High and you can't explain it, run a proper malware scan and, on a work machine, tell your IT team.
+## ⚠️ Honest limits
 
+> [!WARNING]
+> **AUDIT4ALL** is a first look, not antivirus. A clean result means nothing obviously wrong was found, not that your PC is guaranteed safe. If something is flagged **High** and you can't explain it, run a proper malware scan and, on a work machine, tell your IT team.
 
-Contributing
+## Contributing
 
-Bugs, ideas and new port entries for knowledge_base.py are welcome. Open an issue or a pull request.
+Bugs, ideas, and new port entries for `knowledge_base.py` are welcome. Open an issue or a pull request.
 
-<div align="center"> <sub>Built by <a href="https://github.com/Raven9001">Raven9001</a></sub> </div> ```
+<p align="center">
+  <sub>Built by <a href="https://github.com/Raven9001">Raven9001</a></sub>
+</p>
+
