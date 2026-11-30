@@ -132,6 +132,7 @@ AUDIT4ALL works fully offline. Without a key, a built-in rule engine writes the 
 3. **Or** set it before launching:
 
 ```bat
+
 ## 🔒 Privacy
 
 | 🏠 Local | 📝 Text only | 🚫 No key, no upload | ✅ Verified |
@@ -141,7 +142,7 @@ AUDIT4ALL works fully offline. Without a key, a built-in rule engine writes the 
 ## 🛠️ Run from source
 
 ```bash
-git clone [https://github.com/Raven9001/audit4all.git](https://github.com/Raven9001/audit4all.git)
+git clone [https://github.com/RT0x52/audit4all.git](https://github.com/RT0x52/audit4all.git)
 cd audit4all
 pip install -r requirements.txt
 python audit4all.py              # desktop app
@@ -175,6 +176,5 @@ preview.svg         README image
 Bugs, ideas, and new port entries for `knowledge_base.py` are welcome. Open an issue or a pull request.
 
 <p align="center">
-  <sub>Built by <a href="https://github.com/Raven9001">Raven9001</a></sub>
+  <sub>Built by <a href="https://github.com/RT0x52">RT0x52</a></sub>
 </p>
-
